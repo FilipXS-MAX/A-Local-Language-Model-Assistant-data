@@ -1,0 +1,45 @@
+{
+ "run_started_utc": "2026-12-07T20:51:34+00:00",
+ "run_finished_utc": "2026-12-07T20:51:54+00:00",
+ "script_sha256": "ea0f02ac5e5ec687f8cb1947d7996daa3c4b15d96d346a7469d91fbb1e9244bf",
+ "passed": 79,
+ "total": 79,
+ "by_group": {
+  "authentication": {
+   "passed": 11,
+   "total": 11
+  },
+  "tokens": {
+   "passed": 3,
+   "total": 3
+  },
+  "role matrix": {
+   "passed": 40,
+   "total": 40
+  },
+  "write validation": {
+   "passed": 7,
+   "total": 7
+  },
+  "chat read-only": {
+   "passed": 4,
+   "total": 4
+  },
+  "user management": {
+   "passed": 5,
+   "total": 5
+  },
+  "password policy": {
+   "passed": 2,
+   "total": 2
+  },
+  "audit log": {
+   "passed": 4,
+   "total": 4
+  },
+  "WebSocket": {
+   "passed": 3,
+   "total": 3
+  }
+ }
+}

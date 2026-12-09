@@ -1,0 +1,11 @@
+endpoint,minimum_role,WORKER,OPERATOR,ADMIN,SUPER_ADMIN
+stats search,WORKER,200,200,200,200
+chat question,WORKER,200,200,200,200
+current production goal,WORKER,200,200,200,200
+AI operator status,OPERATOR,403,200,200,200
+alarm search,OPERATOR,403,200,200,200
+PLC state (init),OPERATOR,403,200,200,200
+recording status,OPERATOR,403,200,200,200
+"PLC write (unknown variable, never executed)",OPERATOR,403,400,400,400
+user search,ADMIN,403,403,200,200
+production goal search,ADMIN,403,403,200,200

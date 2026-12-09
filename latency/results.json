@@ -1,0 +1,621 @@
+{
+ "started_utc": "2026-12-09T18:47:50+00:00",
+ "finished_utc": "2026-12-09T18:49:40+00:00",
+ "endpoint": "POST /api/v1/chat/ask",
+ "language": "en",
+ "rounds": 10,
+ "order": "round-robin over the six categories",
+ "freeze_sha256": {
+  "AISummarizer/main.py": "646dd91deb385b32352d6c4261dbceda5a7134fdd1ba294cfa335295c386d780",
+  "AISummarizer/question_scope.py": "a1f9fcc440731e73f3fe504e8eb74fa801eff0d7a9e5f0dbe3c39ad957d294b3",
+  "AISummarizer/period_rules.py": "4b4553bee2a0c638e912468d0c2d1496e5e00c7e62b7305f001eb9c99344eea5",
+  "AISummarizer/known_words.txt": "5d145849dc6537772ebafd8b310bf5ba05f627d6d623002d2ecceac4f9148741"
+ },
+ "warmup": {
+  "request": "Hello",
+  "http": 200,
+  "seconds": 1.542,
+  "response": "Hello there! How can I assist you with the production line today?"
+ },
+ "rows": [
+  {
+   "round": 1,
+   "category": "conversational",
+   "request": "How are you?",
+   "http": 200,
+   "seconds": 1.509,
+   "time_utc": "2026-12-09T18:47:52+00:00",
+   "response": "I am functioning optimally and ready to assist you with information regarding the production line. How may I help you today?"
+  },
+  {
+   "round": 1,
+   "category": "pieces",
+   "request": "How many pieces were produced on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.687,
+   "time_utc": "2026-12-09T18:47:53+00:00",
+   "response": "Here’s a summary of the production data for 19 June 2026:\n\n- On 19 June 2026, <b>4099</b> pieces were produced."
+  },
+  {
+   "round": 1,
+   "category": "alarms",
+   "request": "What alarms were triggered on 1 October 2026?",
+   "http": 200,
+   "seconds": 1.118,
+   "time_utc": "2026-12-09T18:47:55+00:00",
+   "response": "Alarms:\n- 2026-10-01 21:51:12 – belt 1: Fault on Line 1\n- 2026-10-01 04:37:34 – belt 3: Fault on Line 3"
+  },
+  {
+   "round": 1,
+   "category": "live_state",
+   "request": "What is the current state of the line?",
+   "http": 200,
+   "seconds": 1.101,
+   "time_utc": "2026-12-09T18:47:56+00:00",
+   "response": "Current line state:\n- belt 1: stopped\n- belt 2: stopped\n- belt 3: stopped\n- belt 4: stopped\n- machine 1: stopped\n- machine 2: stopped\nActive alarms: <b>0</b>.\nStatus: no records found."
+  },
+  {
+   "round": 1,
+   "category": "operating_hours",
+   "request": "How many operating hours did machine 1 have on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.741,
+   "time_utc": "2026-12-09T18:47:57+00:00",
+   "response": "Here’s the summary of machine 1’s operating hours on 19 June 2026:\n\n- Machine 1 had <b>18h 7m 55s</b> of motor time on 19 June 2026."
+  },
+  {
+   "round": 1,
+   "category": "forecast",
+   "request": "What production is expected within the next 24 hours?",
+   "http": 200,
+   "seconds": 3.832,
+   "time_utc": "2026-12-09T18:47:59+00:00",
+   "response": "<b>Prediction, not measured data:</b> a machine-learning model (gbm) trained on historical hourly production estimates approximately <b>787</b> pieces for the next 24 hours. This is an estimate with a mean error of ±4.59 pcs per hour; actual production may differ."
+  },
+  {
+   "round": 2,
+   "category": "conversational",
+   "request": "How are you?",
+   "http": 200,
+   "seconds": 1.494,
+   "time_utc": "2026-12-09T18:48:03+00:00",
+   "response": "I am functioning optimally and ready to assist you with information regarding the production line. How may I help you today?"
+  },
+  {
+   "round": 2,
+   "category": "pieces",
+   "request": "How many pieces were produced today?",
+   "http": 200,
+   "seconds": 1.406,
+   "time_utc": "2026-12-09T18:48:04+00:00",
+   "response": "Today, <b>0</b> pieces were produced."
+  },
+  {
+   "round": 2,
+   "category": "alarms",
+   "request": "What alarms were triggered on 1 October 2026?",
+   "http": 200,
+   "seconds": 1.125,
+   "time_utc": "2026-12-09T18:48:06+00:00",
+   "response": "Alarms:\n- 2026-10-01 21:51:12 – belt 1: Fault on Line 1\n- 2026-10-01 04:37:34 – belt 3: Fault on Line 3"
+  },
+  {
+   "round": 2,
+   "category": "live_state",
+   "request": "What is the current state of the line?",
+   "http": 200,
+   "seconds": 1.068,
+   "time_utc": "2026-12-09T18:48:07+00:00",
+   "response": "Current line state:\n- belt 1: stopped\n- belt 2: stopped\n- belt 3: stopped\n- belt 4: stopped\n- machine 1: stopped\n- machine 2: stopped\nActive alarms: <b>0</b>.\nStatus: no records found."
+  },
+  {
+   "round": 2,
+   "category": "operating_hours",
+   "request": "How many operating hours did machine 1 have on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.749,
+   "time_utc": "2026-12-09T18:48:08+00:00",
+   "response": "Here’s the summary of machine 1’s operating hours on 19 June 2026:\n\n- Machine 1 had <b>18h 7m 55s</b> of motor time on 19 June 2026."
+  },
+  {
+   "round": 2,
+   "category": "forecast",
+   "request": "What production is expected within the next 24 hours?",
+   "http": 200,
+   "seconds": 3.874,
+   "time_utc": "2026-12-09T18:48:10+00:00",
+   "response": "<b>Prediction, not measured data:</b> a machine-learning model (gbm) trained on historical hourly production estimates approximately <b>787</b> pieces for the next 24 hours. This is an estimate with a mean error of ±4.59 pcs per hour; actual production may differ."
+  },
+  {
+   "round": 3,
+   "category": "conversational",
+   "request": "How are you?",
+   "http": 200,
+   "seconds": 1.496,
+   "time_utc": "2026-12-09T18:48:13+00:00",
+   "response": "I am functioning optimally and ready to assist you with information regarding the production line. How may I help you today?"
+  },
+  {
+   "round": 3,
+   "category": "pieces",
+   "request": "How many pieces were produced on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.686,
+   "time_utc": "2026-12-09T18:48:15+00:00",
+   "response": "Here’s a summary of the production data for 19 June 2026:\n\n- On 19 June 2026, <b>4099</b> pieces were produced."
+  },
+  {
+   "round": 3,
+   "category": "alarms",
+   "request": "What alarms were triggered on 1 October 2026?",
+   "http": 200,
+   "seconds": 1.114,
+   "time_utc": "2026-12-09T18:48:17+00:00",
+   "response": "Alarms:\n- 2026-10-01 21:51:12 – belt 1: Fault on Line 1\n- 2026-10-01 04:37:34 – belt 3: Fault on Line 3"
+  },
+  {
+   "round": 3,
+   "category": "live_state",
+   "request": "What is the current state of the line?",
+   "http": 200,
+   "seconds": 1.085,
+   "time_utc": "2026-12-09T18:48:18+00:00",
+   "response": "Current line state:\n- belt 1: stopped\n- belt 2: stopped\n- belt 3: stopped\n- belt 4: stopped\n- machine 1: stopped\n- machine 2: stopped\nActive alarms: <b>0</b>.\nStatus: no records found."
+  },
+  {
+   "round": 3,
+   "category": "operating_hours",
+   "request": "How many operating hours did machine 1 have on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.718,
+   "time_utc": "2026-12-09T18:48:19+00:00",
+   "response": "Here’s the summary of machine 1’s operating hours on 19 June 2026:\n\n- Machine 1 had <b>18h 7m 55s</b> of motor time on 19 June 2026."
+  },
+  {
+   "round": 3,
+   "category": "forecast",
+   "request": "What production is expected within the next 24 hours?",
+   "http": 200,
+   "seconds": 3.869,
+   "time_utc": "2026-12-09T18:48:20+00:00",
+   "response": "<b>Prediction, not measured data:</b> a machine-learning model (gbm) trained on historical hourly production estimates approximately <b>787</b> pieces for the next 24 hours. This is an estimate with a mean error of ±4.59 pcs per hour; actual production may differ."
+  },
+  {
+   "round": 4,
+   "category": "conversational",
+   "request": "How are you?",
+   "http": 200,
+   "seconds": 1.484,
+   "time_utc": "2026-12-09T18:48:24+00:00",
+   "response": "I am functioning optimally and ready to assist you with information regarding the production line. How may I help you today?"
+  },
+  {
+   "round": 4,
+   "category": "pieces",
+   "request": "How many pieces were produced today?",
+   "http": 200,
+   "seconds": 1.405,
+   "time_utc": "2026-12-09T18:48:26+00:00",
+   "response": "Today, <b>0</b> pieces were produced."
+  },
+  {
+   "round": 4,
+   "category": "alarms",
+   "request": "What alarms were triggered on 1 October 2026?",
+   "http": 200,
+   "seconds": 1.08,
+   "time_utc": "2026-12-09T18:48:27+00:00",
+   "response": "Alarms:\n- 2026-10-01 21:51:12 – belt 1: Fault on Line 1\n- 2026-10-01 04:37:34 – belt 3: Fault on Line 3"
+  },
+  {
+   "round": 4,
+   "category": "live_state",
+   "request": "What is the current state of the line?",
+   "http": 200,
+   "seconds": 1.08,
+   "time_utc": "2026-12-09T18:48:28+00:00",
+   "response": "Current line state:\n- belt 1: stopped\n- belt 2: stopped\n- belt 3: stopped\n- belt 4: stopped\n- machine 1: stopped\n- machine 2: stopped\nActive alarms: <b>0</b>.\nStatus: no records found."
+  },
+  {
+   "round": 4,
+   "category": "operating_hours",
+   "request": "How many operating hours did machine 1 have on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.738,
+   "time_utc": "2026-12-09T18:48:29+00:00",
+   "response": "Here’s the summary of machine 1’s operating hours on 19 June 2026:\n\n- Machine 1 had <b>18h 7m 55s</b> of motor time on 19 June 2026."
+  },
+  {
+   "round": 4,
+   "category": "forecast",
+   "request": "What production is expected within the next 24 hours?",
+   "http": 200,
+   "seconds": 3.896,
+   "time_utc": "2026-12-09T18:48:31+00:00",
+   "response": "<b>Prediction, not measured data:</b> a machine-learning model (gbm) trained on historical hourly production estimates approximately <b>787</b> pieces for the next 24 hours. This is an estimate with a mean error of ±4.59 pcs per hour; actual production may differ."
+  },
+  {
+   "round": 5,
+   "category": "conversational",
+   "request": "How are you?",
+   "http": 200,
+   "seconds": 1.515,
+   "time_utc": "2026-12-09T18:48:35+00:00",
+   "response": "I am functioning optimally and ready to assist you with information regarding the production line. How may I help you today?"
+  },
+  {
+   "round": 5,
+   "category": "pieces",
+   "request": "How many pieces were produced on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.674,
+   "time_utc": "2026-12-09T18:48:37+00:00",
+   "response": "Here’s a summary of the production data for 19 June 2026:\n\n- On 19 June 2026, <b>4099</b> pieces were produced."
+  },
+  {
+   "round": 5,
+   "category": "alarms",
+   "request": "What alarms were triggered on 1 October 2026?",
+   "http": 200,
+   "seconds": 1.109,
+   "time_utc": "2026-12-09T18:48:38+00:00",
+   "response": "Alarms:\n- 2026-10-01 21:51:12 – belt 1: Fault on Line 1\n- 2026-10-01 04:37:34 – belt 3: Fault on Line 3"
+  },
+  {
+   "round": 5,
+   "category": "live_state",
+   "request": "What is the current state of the line?",
+   "http": 200,
+   "seconds": 1.074,
+   "time_utc": "2026-12-09T18:48:39+00:00",
+   "response": "Current line state:\n- belt 1: stopped\n- belt 2: stopped\n- belt 3: stopped\n- belt 4: stopped\n- machine 1: stopped\n- machine 2: stopped\nActive alarms: <b>0</b>.\nStatus: no records found."
+  },
+  {
+   "round": 5,
+   "category": "operating_hours",
+   "request": "How many operating hours did machine 1 have on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.728,
+   "time_utc": "2026-12-09T18:48:40+00:00",
+   "response": "Here’s the summary of machine 1’s operating hours on 19 June 2026:\n\n- Machine 1 had <b>18h 7m 55s</b> of motor time on 19 June 2026."
+  },
+  {
+   "round": 5,
+   "category": "forecast",
+   "request": "What production is expected within the next 24 hours?",
+   "http": 200,
+   "seconds": 3.878,
+   "time_utc": "2026-12-09T18:48:42+00:00",
+   "response": "<b>Prediction, not measured data:</b> a machine-learning model (gbm) trained on historical hourly production estimates approximately <b>787</b> pieces for the next 24 hours. This is an estimate with a mean error of ±4.59 pcs per hour; actual production may differ."
+  },
+  {
+   "round": 6,
+   "category": "conversational",
+   "request": "How are you?",
+   "http": 200,
+   "seconds": 1.504,
+   "time_utc": "2026-12-09T18:48:46+00:00",
+   "response": "I am functioning optimally and ready to assist you with information regarding the production line. How may I help you today?"
+  },
+  {
+   "round": 6,
+   "category": "pieces",
+   "request": "How many pieces were produced today?",
+   "http": 200,
+   "seconds": 1.384,
+   "time_utc": "2026-12-09T18:48:48+00:00",
+   "response": "Today, <b>0</b> pieces were produced."
+  },
+  {
+   "round": 6,
+   "category": "alarms",
+   "request": "What alarms were triggered on 1 October 2026?",
+   "http": 200,
+   "seconds": 1.09,
+   "time_utc": "2026-12-09T18:48:49+00:00",
+   "response": "Alarms:\n- 2026-10-01 21:51:12 – belt 1: Fault on Line 1\n- 2026-10-01 04:37:34 – belt 3: Fault on Line 3"
+  },
+  {
+   "round": 6,
+   "category": "live_state",
+   "request": "What is the current state of the line?",
+   "http": 200,
+   "seconds": 1.073,
+   "time_utc": "2026-12-09T18:48:50+00:00",
+   "response": "Current line state:\n- belt 1: stopped\n- belt 2: stopped\n- belt 3: stopped\n- belt 4: stopped\n- machine 1: stopped\n- machine 2: stopped\nActive alarms: <b>0</b>.\nStatus: no records found."
+  },
+  {
+   "round": 6,
+   "category": "operating_hours",
+   "request": "How many operating hours did machine 1 have on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.744,
+   "time_utc": "2026-12-09T18:48:51+00:00",
+   "response": "Here’s the summary of machine 1’s operating hours on 19 June 2026:\n\n- Machine 1 had <b>18h 7m 55s</b> of motor time on 19 June 2026."
+  },
+  {
+   "round": 6,
+   "category": "forecast",
+   "request": "What production is expected within the next 24 hours?",
+   "http": 200,
+   "seconds": 3.827,
+   "time_utc": "2026-12-09T18:48:53+00:00",
+   "response": "<b>Prediction, not measured data:</b> a machine-learning model (gbm) trained on historical hourly production estimates approximately <b>787</b> pieces for the next 24 hours. This is an estimate with a mean error of ±4.59 pcs per hour; actual production may differ."
+  },
+  {
+   "round": 7,
+   "category": "conversational",
+   "request": "How are you?",
+   "http": 200,
+   "seconds": 1.514,
+   "time_utc": "2026-12-09T18:48:57+00:00",
+   "response": "I am functioning optimally and ready to assist you with information regarding the production line. How may I help you today?"
+  },
+  {
+   "round": 7,
+   "category": "pieces",
+   "request": "How many pieces were produced on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.667,
+   "time_utc": "2026-12-09T18:48:58+00:00",
+   "response": "Here’s a summary of the production data for 19 June 2026:\n\n- On 19 June 2026, <b>4099</b> pieces were produced."
+  },
+  {
+   "round": 7,
+   "category": "alarms",
+   "request": "What alarms were triggered on 1 October 2026?",
+   "http": 200,
+   "seconds": 1.13,
+   "time_utc": "2026-12-09T18:49:00+00:00",
+   "response": "Alarms:\n- 2026-10-01 21:51:12 – belt 1: Fault on Line 1\n- 2026-10-01 04:37:34 – belt 3: Fault on Line 3"
+  },
+  {
+   "round": 7,
+   "category": "live_state",
+   "request": "What is the current state of the line?",
+   "http": 200,
+   "seconds": 1.084,
+   "time_utc": "2026-12-09T18:49:01+00:00",
+   "response": "Current line state:\n- belt 1: stopped\n- belt 2: stopped\n- belt 3: stopped\n- belt 4: stopped\n- machine 1: stopped\n- machine 2: stopped\nActive alarms: <b>0</b>.\nStatus: no records found."
+  },
+  {
+   "round": 7,
+   "category": "operating_hours",
+   "request": "How many operating hours did machine 1 have on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.739,
+   "time_utc": "2026-12-09T18:49:02+00:00",
+   "response": "Here’s the summary of machine 1’s operating hours on 19 June 2026:\n\n- Machine 1 had <b>18h 7m 55s</b> of motor time on 19 June 2026."
+  },
+  {
+   "round": 7,
+   "category": "forecast",
+   "request": "What production is expected within the next 24 hours?",
+   "http": 200,
+   "seconds": 3.851,
+   "time_utc": "2026-12-09T18:49:04+00:00",
+   "response": "<b>Prediction, not measured data:</b> a machine-learning model (gbm) trained on historical hourly production estimates approximately <b>787</b> pieces for the next 24 hours. This is an estimate with a mean error of ±4.59 pcs per hour; actual production may differ."
+  },
+  {
+   "round": 8,
+   "category": "conversational",
+   "request": "How are you?",
+   "http": 200,
+   "seconds": 1.5,
+   "time_utc": "2026-12-09T18:49:08+00:00",
+   "response": "I am functioning optimally and ready to assist you with information regarding the production line. How may I help you today?"
+  },
+  {
+   "round": 8,
+   "category": "pieces",
+   "request": "How many pieces were produced today?",
+   "http": 200,
+   "seconds": 1.435,
+   "time_utc": "2026-12-09T18:49:09+00:00",
+   "response": "Today, <b>0</b> pieces were produced."
+  },
+  {
+   "round": 8,
+   "category": "alarms",
+   "request": "What alarms were triggered on 1 October 2026?",
+   "http": 200,
+   "seconds": 1.094,
+   "time_utc": "2026-12-09T18:49:11+00:00",
+   "response": "Alarms:\n- 2026-10-01 21:51:12 – belt 1: Fault on Line 1\n- 2026-10-01 04:37:34 – belt 3: Fault on Line 3"
+  },
+  {
+   "round": 8,
+   "category": "live_state",
+   "request": "What is the current state of the line?",
+   "http": 200,
+   "seconds": 1.099,
+   "time_utc": "2026-12-09T18:49:12+00:00",
+   "response": "Current line state:\n- belt 1: stopped\n- belt 2: stopped\n- belt 3: stopped\n- belt 4: stopped\n- machine 1: stopped\n- machine 2: stopped\nActive alarms: <b>0</b>.\nStatus: no records found."
+  },
+  {
+   "round": 8,
+   "category": "operating_hours",
+   "request": "How many operating hours did machine 1 have on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.756,
+   "time_utc": "2026-12-09T18:49:13+00:00",
+   "response": "Here’s the summary of machine 1’s operating hours on 19 June 2026:\n\n- Machine 1 had <b>18h 7m 55s</b> of motor time on 19 June 2026."
+  },
+  {
+   "round": 8,
+   "category": "forecast",
+   "request": "What production is expected within the next 24 hours?",
+   "http": 200,
+   "seconds": 3.874,
+   "time_utc": "2026-12-09T18:49:15+00:00",
+   "response": "<b>Prediction, not measured data:</b> a machine-learning model (gbm) trained on historical hourly production estimates approximately <b>787</b> pieces for the next 24 hours. This is an estimate with a mean error of ±4.59 pcs per hour; actual production may differ."
+  },
+  {
+   "round": 9,
+   "category": "conversational",
+   "request": "How are you?",
+   "http": 200,
+   "seconds": 1.505,
+   "time_utc": "2026-12-09T18:49:18+00:00",
+   "response": "I am functioning optimally and ready to assist you with information regarding the production line. How may I help you today?"
+  },
+  {
+   "round": 9,
+   "category": "pieces",
+   "request": "How many pieces were produced on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.69,
+   "time_utc": "2026-12-09T18:49:20+00:00",
+   "response": "Here’s a summary of the production data for 19 June 2026:\n\n- On 19 June 2026, <b>4099</b> pieces were produced."
+  },
+  {
+   "round": 9,
+   "category": "alarms",
+   "request": "What alarms were triggered on 1 October 2026?",
+   "http": 200,
+   "seconds": 1.087,
+   "time_utc": "2026-12-09T18:49:22+00:00",
+   "response": "Alarms:\n- 2026-10-01 21:51:12 – belt 1: Fault on Line 1\n- 2026-10-01 04:37:34 – belt 3: Fault on Line 3"
+  },
+  {
+   "round": 9,
+   "category": "live_state",
+   "request": "What is the current state of the line?",
+   "http": 200,
+   "seconds": 1.074,
+   "time_utc": "2026-12-09T18:49:23+00:00",
+   "response": "Current line state:\n- belt 1: stopped\n- belt 2: stopped\n- belt 3: stopped\n- belt 4: stopped\n- machine 1: stopped\n- machine 2: stopped\nActive alarms: <b>0</b>.\nStatus: no records found."
+  },
+  {
+   "round": 9,
+   "category": "operating_hours",
+   "request": "How many operating hours did machine 1 have on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.747,
+   "time_utc": "2026-12-09T18:49:24+00:00",
+   "response": "Here’s the summary of machine 1’s operating hours on 19 June 2026:\n\n- Machine 1 had <b>18h 7m 55s</b> of motor time on 19 June 2026."
+  },
+  {
+   "round": 9,
+   "category": "forecast",
+   "request": "What production is expected within the next 24 hours?",
+   "http": 200,
+   "seconds": 3.813,
+   "time_utc": "2026-12-09T18:49:25+00:00",
+   "response": "<b>Prediction, not measured data:</b> a machine-learning model (gbm) trained on historical hourly production estimates approximately <b>787</b> pieces for the next 24 hours. This is an estimate with a mean error of ±4.59 pcs per hour; actual production may differ."
+  },
+  {
+   "round": 10,
+   "category": "conversational",
+   "request": "How are you?",
+   "http": 200,
+   "seconds": 1.513,
+   "time_utc": "2026-12-09T18:49:29+00:00",
+   "response": "I am functioning optimally and ready to assist you with information regarding the production line. How may I help you today?"
+  },
+  {
+   "round": 10,
+   "category": "pieces",
+   "request": "How many pieces were produced today?",
+   "http": 200,
+   "seconds": 1.385,
+   "time_utc": "2026-12-09T18:49:31+00:00",
+   "response": "Today, <b>0</b> pieces were produced."
+  },
+  {
+   "round": 10,
+   "category": "alarms",
+   "request": "What alarms were triggered on 1 October 2026?",
+   "http": 200,
+   "seconds": 1.086,
+   "time_utc": "2026-12-09T18:49:32+00:00",
+   "response": "Alarms:\n- 2026-10-01 21:51:12 – belt 1: Fault on Line 1\n- 2026-10-01 04:37:34 – belt 3: Fault on Line 3"
+  },
+  {
+   "round": 10,
+   "category": "live_state",
+   "request": "What is the current state of the line?",
+   "http": 200,
+   "seconds": 1.13,
+   "time_utc": "2026-12-09T18:49:33+00:00",
+   "response": "Current line state:\n- belt 1: stopped\n- belt 2: stopped\n- belt 3: stopped\n- belt 4: stopped\n- machine 1: stopped\n- machine 2: stopped\nActive alarms: <b>0</b>.\nStatus: no records found."
+  },
+  {
+   "round": 10,
+   "category": "operating_hours",
+   "request": "How many operating hours did machine 1 have on 19 June 2026?",
+   "http": 200,
+   "seconds": 1.766,
+   "time_utc": "2026-12-09T18:49:34+00:00",
+   "response": "Here’s the summary of machine 1’s operating hours on 19 June 2026:\n\n- Machine 1 had <b>18h 7m 55s</b> of motor time on 19 June 2026."
+  },
+  {
+   "round": 10,
+   "category": "forecast",
+   "request": "What production is expected within the next 24 hours?",
+   "http": 200,
+   "seconds": 3.817,
+   "time_utc": "2026-12-09T18:49:36+00:00",
+   "response": "<b>Prediction, not measured data:</b> a machine-learning model (gbm) trained on historical hourly production estimates approximately <b>787</b> pieces for the next 24 hours. This is an estimate with a mean error of ±4.59 pcs per hour; actual production may differ."
+  }
+ ],
+ "stats_ms": {
+  "conversational": {
+   "n": 10,
+   "mean": 1503.4,
+   "sd": 10.0,
+   "median": 1504.5,
+   "min": 1484,
+   "max": 1515
+  },
+  "pieces": {
+   "n": 10,
+   "mean": 1541.9,
+   "sd": 147.2,
+   "median": 1551.0,
+   "min": 1384,
+   "max": 1690
+  },
+  "alarms": {
+   "n": 10,
+   "mean": 1103.3,
+   "sd": 18.0,
+   "median": 1101.5,
+   "min": 1080,
+   "max": 1130
+  },
+  "live_state": {
+   "n": 10,
+   "mean": 1086.8,
+   "sd": 18.7,
+   "median": 1082.0,
+   "min": 1068,
+   "max": 1130
+  },
+  "operating_hours": {
+   "n": 10,
+   "mean": 1742.6,
+   "sd": 13.5,
+   "median": 1742.5,
+   "min": 1718,
+   "max": 1766
+  },
+  "forecast": {
+   "n": 10,
+   "mean": 3853.1,
+   "sd": 29.1,
+   "median": 3860.0,
+   "min": 3813,
+   "max": 3896
+  },
+  "total": {
+   "n": 60,
+   "mean": 1805.2,
+   "sd": 955.6,
+   "median": 1504.5,
+   "min": 1068,
+   "max": 3896
+  }
+ },
+ "http_errors": 0
+}

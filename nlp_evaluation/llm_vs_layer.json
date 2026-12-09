@@ -1,0 +1,52 @@
+{
+ "n_questions": 450,
+ "parse_failures": 0,
+ "fields": {
+  "metric/all": {
+   "label": "Metric",
+   "n": 450,
+   "llm_alone": 372,
+   "after_layer": 442,
+   "corrected": 78,
+   "introduced": 8,
+   "mcnemar_exact_p": 1.5235832099273424e-15
+  },
+  "target/all": {
+   "label": "Target / entity",
+   "n": 450,
+   "llm_alone": 318,
+   "after_layer": 439,
+   "corrected": 128,
+   "introduced": 7,
+   "mcnemar_exact_p": 6.717980078383356e-30
+  },
+  "filter/all": {
+   "label": "Time filter",
+   "n": 450,
+   "llm_alone": 247,
+   "after_layer": 435,
+   "corrected": 198,
+   "introduced": 10,
+   "mcnemar_exact_p": 1.7159517841606121e-46
+  },
+  "filter/with_time_reference": {
+   "label": "Time filter",
+   "n": 396,
+   "llm_alone": 221,
+   "after_layer": 383,
+   "corrected": 172,
+   "introduced": 10,
+   "mcnemar_exact_p": 2.957410515079597e-39
+  }
+ },
+ "interventions_questions": {
+  "source_reset": 331,
+  "metric_demoted_to_general_chat": 80,
+  "target_filtered": 50,
+  "filter_set_unsupported": 18,
+  "filter_set_future": 9,
+  "invalid_target_rejected": 12
+ },
+ "refused_or_demoted": 119,
+ "note": "The language model does not output the data source; the source is always set by the deterministic layer ('source_reset'), so the source and the complete intent are not compared for the model alone."
+}
